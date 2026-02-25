@@ -1,0 +1,37 @@
+HYPOTHESIS TEST RESULTS Customer Churn Statistical Analysis
+
+Test 1: Independent T-Test (Monthly Charges vs Churn) Null Hypothesis
+(H0): There is no significant difference in Monthly Charges between
+churned and non-churned customers. Alternative Hypothesis (H1): There is
+a significant difference in Monthly Charges between churned and
+non-churned customers. Result: Based on the computed p-value (see
+notebook output), the null hypothesis is rejected if p < 0.05.
+Conclusion: Monthly Charges significantly affect customer churn when p <
+0.05.
+
+------------------------------------------------------------------------
+
+Test 2: Independent T-Test (Tenure vs Churn) Null Hypothesis (H0): There
+is no significant difference in Tenure between churned and non-churned
+customers. Alternative Hypothesis (H1): There is a significant
+difference in Tenure between churned and non-churned customers. Result:
+Based on the computed p-value (see notebook output), the null hypothesis
+is rejected if p < 0.05. Conclusion: Customer tenure significantly
+influences churn behavior when p < 0.05.
+
+------------------------------------------------------------------------
+
+Test 3: One-Way ANOVA (Monthly Charges across Contract Types) Null
+Hypothesis (H0): Mean Monthly Charges are equal across all Contract
+types. Alternative Hypothesis (H1): At least one Contract type has a
+different mean Monthly Charge. Result: Based on the computed p-value
+(see notebook output), the null hypothesis is rejected if p < 0.05.
+Conclusion: Contract type significantly impacts Monthly Charges when p <
+0.05.
+
+------------------------------------------------------------------------
+
+Overall Interpretation: If all calculated p-values are less than 0.05,
+we conclude that Monthly Charges, Tenure, and Contract Type have
+statistically significant relationships with customer churn. These
+insights can be used to develop targeted retention strategies.
